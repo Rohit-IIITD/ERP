@@ -1,0 +1,1515 @@
+"C:\Program Files\Java\jdk-22\bin\java.exe" --enable-preview "-javaagent:C:\Program Files\JetBrains\IntelliJ IDEA 2024.2.1\lib\idea_rt.jar=57616:C:\Program Files\JetBrains\IntelliJ IDEA 2024.2.1\bin" -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -classpath D:\AP\AP_1.java\out\production\AP_1.java Main
+welcome to ERP system
+1. Signup
+2. Login
+3. Exit
+enter 1/2/3: 1
+signup (student/professor/administrator/ta): student
+name: rohit
+email: 1
+password: 1
+student signed up done.
+welcome to ERP system
+1. Signup
+2. Login
+3. Exit
+enter 1/2/3: 1
+signup (student/professor/administrator/ta): professor
+name: kunal
+email: 2
+password: 2
+professor signed up done.
+welcome to ERP system
+1. Signup
+2. Login
+3. Exit
+enter 1/2/3: 1
+signup (student/professor/administrator/ta): administrator
+name: renu
+email: 3
+password: 3
+administrator signed up done.
+welcome to ERP system
+1. Signup
+2. Login
+3. Exit
+enter 1/2/3: 1
+signup (student/professor/administrator/ta): ta
+name: Bhan
+email: 4
+password: 4
+ta signed up done.
+welcome to ERP system
+1. Signup
+2. Login
+3. Exit
+enter 1/2/3: 2
+email: 3
+password: 3
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 6
+course catalog:
+CS101: IP - 4 credits, Timings: MWF 9-10AM
+CS102: M I - 4 credits, Timings: MWF 10-11AM
+CS103: COM - 4 credits, Timings: MWF 11AM-12PM
+CS104: HCI - 4 credits, Timings: MWF 1-2PM
+CS105: DC - 4 credits, Timings: MWF 2-3PM
+CS201: DSA - 4 credits, Timings: TTh 10-11:30AM
+CS202: M II - 4 credits, Timings: TTh 11:30AM-1PM
+CS203: DDV - 4 credits, Timings: TTh 1-2:30PM
+CS204: VDC - 4 credits, Timings: TTh 2:30-4PM
+CS205: CO - 4 credits, Timings: TTh 4-5:30PM
+CS301: AP - 4 credits, Timings: MW 1-2:30PM
+CS302: M 3 - 4 credits, Timings: TTh 1-2:30PM
+CS303: OS - 4 credits, Timings: MWF 11AM-12PM
+CS304: DPP - 4 credits, Timings: TTh 3-4:30PM
+CS305: RMSSD - 4 credits, Timings: MW 2:30-4PM
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 1
+course details to add:
+coursecode: CS1001
+course title: ai
+credits: 4
+new course added: ai
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 7
+coursecode to delete: CS1001
+course deleted: ai
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 8
+coursecode: CS101
+Enter drop deadline (yyyy-MM-dd): 2024-10-10
+drop deadline set for IP to Thu Oct 10 00:00:00 IST 2024
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 8
+coursecode: CS102
+Enter drop deadline (yyyy-MM-dd): 2024-10-10
+drop deadline set for M I to Thu Oct 10 00:00:00 IST 2024
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 8
+coursecode: CS103
+Enter drop deadline (yyyy-MM-dd): 2024-10-10
+drop deadline set for COM to Thu Oct 10 00:00:00 IST 2024
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 8
+coursecode: CS104
+Enter drop deadline (yyyy-MM-dd): 2024-10-10
+drop deadline set for HCI to Thu Oct 10 00:00:00 IST 2024
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 8
+coursecode: CS105
+Enter drop deadline (yyyy-MM-dd): 2024-10-01
+drop deadline set for DC to Tue Oct 01 00:00:00 IST 2024
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 3
+professor email: 2
+coursecode: CS101
+now managing course: IP
+assigned kunal to IP
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 3
+professor email: 2
+coursecode: CS102
+now managing course: M I
+assigned kunal to M I
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 3
+professor email: CS103
+prof not found.
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 3
+professor email: 2
+coursecode: CS104
+now managing course: HCI
+assigned kunal to HCI
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 2
+managing student records:
+1. view student records
+2. update student name
+1
+name: rohit, email: 1
+courses: 
+your schedule:
+academic progress for semester :
+SGPA for semester : 0.0
+CGPA for semesters: 0.0
+
+------------
+name: Bhan, email: 4
+courses: 
+your schedule:
+academic progress for semester :
+CS101 IP - Grade: A
+CS104 HCI - Grade: A
+CS103 COM - Grade: A
+CS102 M I - Grade: A
+CS105 DC - Grade: A
+SGPA for semester : 9.0
+CGPA for semesters: 9.0
+
+------------
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 2
+managing student records:
+1. view student records
+2. update student name
+2
+enter student email to update: 
+1
+enter new name for student:
+Rohit
+student name updated.
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 9
+logging out...
+welcome to ERP system
+1. Signup
+2. Login
+3. Exit
+enter 1/2/3: 2
+email: 1
+password: 1
+
+Student mode:
+1. View courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. Logout
+enter: 1
+available courses:
+Course: IP (CS101) - Credits: 4, Schedule: MWF 9-10AM, Professor: kunal
+Course: M I (CS102) - Credits: 4, Schedule: MWF 10-11AM, Professor: kunal
+Course: COM (CS103) - Credits: 4, Schedule: MWF 11AM-12PM, Professor: No professor assigned
+Course: HCI (CS104) - Credits: 4, Schedule: MWF 1-2PM, Professor: kunal
+Course: DC (CS105) - Credits: 4, Schedule: MWF 2-3PM, Professor: No professor assigned
+Course: DSA (CS201) - Credits: 4, Schedule: TTh 10-11:30AM, Professor: No professor assigned
+Course: M II (CS202) - Credits: 4, Schedule: TTh 11:30AM-1PM, Professor: No professor assigned
+Course: DDV (CS203) - Credits: 4, Schedule: TTh 1-2:30PM, Professor: No professor assigned
+Course: VDC (CS204) - Credits: 4, Schedule: TTh 2:30-4PM, Professor: No professor assigned
+Course: CO (CS205) - Credits: 4, Schedule: TTh 4-5:30PM, Professor: No professor assigned
+Course: AP (CS301) - Credits: 4, Schedule: MW 1-2:30PM, Professor: No professor assigned
+Course: M 3 (CS302) - Credits: 4, Schedule: TTh 1-2:30PM, Professor: No professor assigned
+Course: OS (CS303) - Credits: 4, Schedule: MWF 11AM-12PM, Professor: No professor assigned
+Course: DPP (CS304) - Credits: 4, Schedule: TTh 3-4:30PM, Professor: No professor assigned
+Course: RMSSD (CS305) - Credits: 4, Schedule: MW 2:30-4PM, Professor: No professor assigned
+
+Student mode:
+1. View courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. Logout
+enter: 2
+available courses:
+CS101: IP
+CS102: M I
+CS103: COM
+CS104: HCI
+CS105: DC
+CS201: DSA
+CS202: M II
+CS203: DDV
+CS204: VDC
+CS205: CO
+CS301: AP
+CS302: M 3
+CS303: OS
+CS304: DPP
+CS305: RMSSD
+coursecode: CS101
+successfully registered for : IP
+
+Student mode:
+1. View courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. Logout
+enter: 2
+available courses:
+CS101: IP
+CS102: M I
+CS103: COM
+CS104: HCI
+CS105: DC
+CS201: DSA
+CS202: M II
+CS203: DDV
+CS204: VDC
+CS205: CO
+CS301: AP
+CS302: M 3
+CS303: OS
+CS304: DPP
+CS305: RMSSD
+coursecode: CS201
+you have not completed prerequisites: IP
+
+Student mode:
+1. View courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. Logout
+enter: 2
+available courses:
+CS101: IP
+CS102: M I
+CS103: COM
+CS104: HCI
+CS105: DC
+CS201: DSA
+CS202: M II
+CS203: DDV
+CS204: VDC
+CS205: CO
+CS301: AP
+CS302: M 3
+CS303: OS
+CS304: DPP
+CS305: RMSSD
+coursecode: CS102
+successfully registered for : M I
+
+Student mode:
+1. View courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. Logout
+enter: 2
+available courses:
+CS101: IP
+CS102: M I
+CS103: COM
+CS104: HCI
+CS105: DC
+CS201: DSA
+CS202: M II
+CS203: DDV
+CS204: VDC
+CS205: CO
+CS301: AP
+CS302: M 3
+CS303: OS
+CS304: DPP
+CS305: RMSSD
+coursecode: CS103
+successfully registered for : COM
+
+Student mode:
+1. View courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. Logout
+enter: 2
+available courses:
+CS101: IP
+CS102: M I
+CS103: COM
+CS104: HCI
+CS105: DC
+CS201: DSA
+CS202: M II
+CS203: DDV
+CS204: VDC
+CS205: CO
+CS301: AP
+CS302: M 3
+CS303: OS
+CS304: DPP
+CS305: RMSSD
+coursecode: CS104
+successfully registered for : HCI
+
+Student mode:
+1. View courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. Logout
+enter: 2
+available courses:
+CS101: IP
+CS102: M I
+CS103: COM
+CS104: HCI
+CS105: DC
+CS201: DSA
+CS202: M II
+CS203: DDV
+CS204: VDC
+CS205: CO
+CS301: AP
+CS302: M 3
+CS303: OS
+CS304: DPP
+CS305: RMSSD
+coursecode: CS105
+successfully registered for : DC
+
+Student mode:
+1. View courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. Logout
+enter: 4
+enrolled courses:
+CS101: IP
+CS102: M I
+CS103: COM
+CS104: HCI
+CS105: DC
+coursecode to drop: CS105
+cannot drop the course. drop deadline passed.
+
+Student mode:
+1. View courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. Logout
+enter: 4
+enrolled courses:
+CS101: IP
+CS102: M I
+CS103: COM
+CS104: HCI
+CS105: DC
+coursecode to drop: CS104
+dropped course: HCI
+
+Student mode:
+1. View courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. Logout
+enter: 2
+available courses:
+CS101: IP
+CS102: M I
+CS103: COM
+CS104: HCI
+CS105: DC
+CS201: DSA
+CS202: M II
+CS203: DDV
+CS204: VDC
+CS205: CO
+CS301: AP
+CS302: M 3
+CS303: OS
+CS304: DPP
+CS305: RMSSD
+coursecode: CS104
+successfully registered for : HCI
+
+Student mode:
+1. View courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. Logout
+enter: 8
+complaint: HELLO
+complaint ID: 1
+
+Student mode:
+1. View courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. Logout
+enter: 12
+logging out...
+welcome to ERP system
+1. Signup
+2. Login
+3. Exit
+enter 1/2/3: 2
+email: 4
+password: 4
+
+TA mode:
+1. View Courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. View grades of student of 1st sem
+13. Assign grade to student
+14. Logout
+enter: 2
+available Courses:
+CS101: IP
+CS102: M I
+CS103: COM
+CS104: HCI
+CS105: DC
+CS201: DSA
+CS202: M II
+CS203: DDV
+CS204: VDC
+CS205: CO
+CS301: AP
+CS302: M 3
+CS303: OS
+CS304: DPP
+CS305: RMSSD
+Enter course code: CS101
+TA can only register for CS201-CS205 and CS301-CS305.
+
+TA mode:
+1. View Courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. View grades of student of 1st sem
+13. Assign grade to student
+14. Logout
+enter: 2
+available Courses:
+CS101: IP
+CS102: M I
+CS103: COM
+CS104: HCI
+CS105: DC
+CS201: DSA
+CS202: M II
+CS203: DDV
+CS204: VDC
+CS205: CO
+CS301: AP
+CS302: M 3
+CS303: OS
+CS304: DPP
+CS305: RMSSD
+Enter course code: CS201
+successfully registered for : DSA
+
+TA mode:
+1. View Courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. View grades of student of 1st sem
+13. Assign grade to student
+14. Logout
+enter: 2
+available Courses:
+CS101: IP
+CS102: M I
+CS103: COM
+CS104: HCI
+CS105: DC
+CS201: DSA
+CS202: M II
+CS203: DDV
+CS204: VDC
+CS205: CO
+CS301: AP
+CS302: M 3
+CS303: OS
+CS304: DPP
+CS305: RMSSD
+Enter course code: CS202
+successfully registered for : M II
+
+TA mode:
+1. View Courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. View grades of student of 1st sem
+13. Assign grade to student
+14. Logout
+enter: 2
+available Courses:
+CS101: IP
+CS102: M I
+CS103: COM
+CS104: HCI
+CS105: DC
+CS201: DSA
+CS202: M II
+CS203: DDV
+CS204: VDC
+CS205: CO
+CS301: AP
+CS302: M 3
+CS303: OS
+CS304: DPP
+CS305: RMSSD
+Enter course code: CS203
+successfully registered for : DDV
+
+TA mode:
+1. View Courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. View grades of student of 1st sem
+13. Assign grade to student
+14. Logout
+enter: 2
+available Courses:
+CS101: IP
+CS102: M I
+CS103: COM
+CS104: HCI
+CS105: DC
+CS201: DSA
+CS202: M II
+CS203: DDV
+CS204: VDC
+CS205: CO
+CS301: AP
+CS302: M 3
+CS303: OS
+CS304: DPP
+CS305: RMSSD
+Enter course code: CS204
+successfully registered for : VDC
+
+TA mode:
+1. View Courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. View grades of student of 1st sem
+13. Assign grade to student
+14. Logout
+enter: 2
+available Courses:
+CS101: IP
+CS102: M I
+CS103: COM
+CS104: HCI
+CS105: DC
+CS201: DSA
+CS202: M II
+CS203: DDV
+CS204: VDC
+CS205: CO
+CS301: AP
+CS302: M 3
+CS303: OS
+CS304: DPP
+CS305: RMSSD
+Enter course code: CS205
+successfully registered for : CO
+
+TA mode:
+1. View Courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. View grades of student of 1st sem
+13. Assign grade to student
+14. Logout
+enter: 3
+enrolled courses:
+Course: DSA (CS201) - Credits: 4, Schedule: TTh 10-11:30AM, Professor: No professor assigned
+Course: M II (CS202) - Credits: 4, Schedule: TTh 11:30AM-1PM, Professor: No professor assigned
+Course: DDV (CS203) - Credits: 4, Schedule: TTh 1-2:30PM, Professor: No professor assigned
+Course: VDC (CS204) - Credits: 4, Schedule: TTh 2:30-4PM, Professor: No professor assigned
+Course: CO (CS205) - Credits: 4, Schedule: TTh 4-5:30PM, Professor: No professor assigned
+
+TA mode:
+1. View Courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. View grades of student of 1st sem
+13. Assign grade to student
+14. Logout
+enter: 5
+your schedule:
+DSA - TTh 10-11:30AM
+M II - TTh 11:30AM-1PM
+DDV - TTh 1-2:30PM
+VDC - TTh 2:30-4PM
+CO - TTh 4-5:30PM
+
+TA mode:
+1. View Courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. View grades of student of 1st sem
+13. Assign grade to student
+14. Logout
+enter: 14
+logging out...
+welcome to ERP system
+1. Signup
+2. Login
+3. Exit
+enter 1/2/3: 2
+email: 2
+password: 2
+
+Professor mode:
+1. View taughtcourse
+2. Update course detail
+3. View enrolled students
+4. View feedback
+5. Logout
+Choose option: 1
+you currently teaching: IP
+you currently teaching: M I
+you currently teaching: HCI
+
+Professor mode:
+1. View taughtcourse
+2. Update course detail
+3. View enrolled students
+4. View feedback
+5. Logout
+Choose option: 3
+enrolled students:
+course: IP
+name: Rohit email: 1
+course: M I
+name: Rohit email: 1
+course: HCI
+name: Rohit email: 1
+
+Professor mode:
+1. View taughtcourse
+2. Update course detail
+3. View enrolled students
+4. View feedback
+5. Logout
+Choose option: 5
+logging out...
+welcome to ERP system
+1. Signup
+2. Login
+3. Exit
+enter 1/2/3: 2
+email: 3
+password: 3
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 5
+student email: 1
+coursecode: CS101
+enter grade: A
+grade A assigned to Rohit for IP
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 5
+student email: 1
+coursecode: CS102
+enter grade: A
+grade A assigned to Rohit for M I
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 5
+student email: 1
+coursecode: CS103
+enter grade: A
+grade A assigned to Rohit for COM
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 5
+student email: 1
+coursecode: CS104
+enter grade: A
+grade A assigned to Rohit for HCI
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 5
+student email: 1
+coursecode: CS105
+enter grade: A
+grade A assigned to Rohit for DC
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 5
+student email: 4
+coursecode: CS201
+enter grade: A
+grade A assigned to Bhan for DSA
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 5
+student email: 2
+student not found.
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 5
+student email: 4
+coursecode: CS202
+enter grade: A
+grade A assigned to Bhan for M II
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 5
+student email: 4
+coursecode: CS203
+enter grade: A
+grade A assigned to Bhan for DDV
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 5
+student email: 4
+coursecode: CS204
+enter grade: A
+grade A assigned to Bhan for VDC
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 5
+student email: 4
+coursecode: CS205
+enter grade: A
+grade A assigned to Bhan for CO
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 4
+Complaints:
+Complaint ID: 1
+Description: HELLO
+Resolution: 
+------------
+complaint ID to resolve: 1
+resolution: DONE
+Complaint resolved.
+
+Administrator Menu:
+1. Manage course catalog
+2. Manage student records
+3. Assign prof to course
+4. Handle complaint
+5. Assign grade to student
+6. View course catalog
+7. Delete course
+8. Set drop deadline for course
+9. logout
+Choose option: 9
+logging out...
+welcome to ERP system
+1. Signup
+2. Login
+3. Exit
+enter 1/2/3: 2
+email: 1
+password: 1
+
+Student mode:
+1. View courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. Logout
+enter: 6
+academic progress for semester :
+CS101 IP - Grade: A
+CS104 HCI - Grade: A
+CS103 COM - Grade: A
+CS102 M I - Grade: A
+CS105 DC - Grade: A
+SGPA for semester : 9.0
+CGPA for semesters: 9.0
+
+
+Student mode:
+1. View courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. Logout
+enter: 7
+completed Courses:
+IP - grade: A
+HCI - grade: A
+COM - grade: A
+M I - grade: A
+DC - grade: A
+
+Student mode:
+1. View courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. Logout
+enter: 10
+coursecode: CS101
+text feedback: HI, THERE
+text feedback added.
+
+Student mode:
+1. View courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. Logout
+enter: 11
+coursecode: CS101
+num feedback(1-5): 5
+nume feedback added.
+
+Student mode:
+1. View courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. Logout
+enter: 12
+logging out...
+welcome to ERP system
+1. Signup
+2. Login
+3. Exit
+enter 1/2/3: 2
+email: 2
+password: 2
+
+Professor mode:
+1. View taughtcourse
+2. Update course detail
+3. View enrolled students
+4. View feedback
+5. Logout
+Choose option: 3
+enrolled students:
+course: IP
+name: Rohit email: 1
+course: M I
+name: Rohit email: 1
+course: HCI
+name: Rohit email: 1
+
+Professor mode:
+1. View taughtcourse
+2. Update course detail
+3. View enrolled students
+4. View feedback
+5. Logout
+Choose option: 4
+coursecode to view feedback: CS101
+feedback for course: IP
+text feedback:
+name: Rohit email: 1 feedback: HI, THERE
+num feedback:
+name: Rohit email: 1 feedback: 5
+
+Professor mode:
+1. View taughtcourse
+2. Update course detail
+3. View enrolled students
+4. View feedback
+5. Logout
+Choose option: 5
+logging out...
+welcome to ERP system
+1. Signup
+2. Login
+3. Exit
+enter 1/2/3: 2
+email: 1
+password: 1
+
+Student mode:
+1. View courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. Logout
+enter: 9
+complaint status:
+Complaint ID: 1
+Description: HELLO
+Status: Resolved
+Resolution: DONE
+-------------------
+
+Student mode:
+1. View courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. Logout
+enter: 12
+logging out...
+welcome to ERP system
+1. Signup
+2. Login
+3. Exit
+enter 1/2/3: 2
+email: 4
+password: 4
+
+TA mode:
+1. View Courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. View grades of student of 1st sem
+13. Assign grade to student
+14. Logout
+enter: 6
+academic progress for semester :
+CS101 IP - Grade: A
+CS104 HCI - Grade: A
+CS203 DDV - Grade: A
+CS204 VDC - Grade: A
+CS103 COM - Grade: A
+CS201 DSA - Grade: A
+CS205 CO - Grade: A
+CS102 M I - Grade: A
+CS105 DC - Grade: A
+CS202 M II - Grade: A
+SGPA for semester : 9.0
+CGPA for semesters: 9.0
+
+
+TA mode:
+1. View Courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. View grades of student of 1st sem
+13. Assign grade to student
+14. Logout
+enter: 7
+
+TA mode:
+1. View Courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. View grades of student of 1st sem
+13. Assign grade to student
+14. Logout
+enter: 12
+coursecode: CS101
+grades for course: IP
+name: Rohit email: 1 grade: A
+
+TA mode:
+1. View Courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. View grades of student of 1st sem
+13. Assign grade to student
+14. Logout
+enter: 13
+student email: 1
+coursecode: CS101
+assign grade: A+
+grade assigned: A+ to: Rohit
+
+TA mode:
+1. View Courses
+2. Register for course
+3. View registered courses
+4. Drop course
+5. View schedule
+6. Track academic progress
+7. Get completed courses
+8. Submit complaint
+9. View complaint status
+10. Give text feedback
+11. Give num feedback
+12. View grades of student of 1st sem
+13. Assign grade to student
+14. Logout
+enter: 14
+logging out...
+welcome to ERP system
+1. Signup
+2. Login
+3. Exit
+enter 1/2/3: 3
+exiting...
+
+Process finished with exit code 0
